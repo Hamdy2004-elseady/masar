@@ -2,24 +2,31 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>مسار — خطة طريق للتعلّم</title>
   <meta name="description" content="مسار: خطة طريق على شكل عقد، كل عقدة فيها اللي تتعلمه، الفيديوهات، القراءة، اللاب، والشهادة. مبنية على ٥١ إعلان وظيفة junior حقيقي.">
   <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#08080a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50 5 89 27 89 73 50 95 11 73 11 27' fill='none' stroke='%23ff2f45' stroke-width='7'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="account.css">
 </head>
 <body>
-  <div class="wrap">
-    <header class="site-head" id="site-head"></header>
-    <main id="app"></main>
-    <footer class="site-foot" id="site-foot"></footer>
+  <div class="shell">
+    <aside class="side" id="side"></aside>
+    <div class="work">
+      <header class="topbar" id="topbar"></header>
+      <main id="app"></main>
+      <footer class="site-foot" id="site-foot"></footer>
+    </div>
   </div>
+  <div class="scrim" id="scrim" hidden></div>
 
   <script src="supabase-config.js"></script>
   <script src="data.js"></script>
   <script src="progress.js"></script>
   <script src="account.js"></script>
+  <script src="map.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
